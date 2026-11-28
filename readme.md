@@ -45,9 +45,10 @@ _This list is updated automatically by the Metropolia ICT extension._
 - 4. Options from an array of objects: ✔ completed, 2/2 test points (`js-4/t4/4.js`)
 - 5. Picture cards: ✔ completed, 5/5 test points (`js-4/t5/5.js`)
 
-### JS module 5: AJAX (5 / 23 points)
+### JS module 5: AJAX (12 / 23 points)
 
 - 1. TV series search form: ✔ completed, 2/2 test points (`js-5/assignment-1/assignment-1.html`)
 - 2. Fetch the search results: ✔ completed, 3/3 test points (`js-5/assignment-2/assignment-2.js`)
+- 3. Show the results on the page: ✔ completed, 7/7 test points (`js-5/assignment-3/assignment-3.js`)
 
 <!-- metropolia:progress:end -->
